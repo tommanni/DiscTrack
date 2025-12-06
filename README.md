@@ -1,6 +1,6 @@
 # DiscTrack
 
-A disc golf tracking application for Android, created as a course project for Mobile Programming (Mobiiliohjelmointi) 2014. Track your rounds, find courses in Finland, and analyze your performance statistics.
+A disc golf tracking application for Android, created as a course project for Mobile Programming (Mobiiliohjelmointi) 2024. Track your rounds, find courses in Finland, and analyze your performance statistics.
 
 ## Features
 
@@ -78,7 +78,7 @@ The original PDGA disc golf course API is no longer available to new developers,
 
 ## Project Info
 
-This project was created as a course assignment for **Mobile Programming (Mobiiliohjelmointi) 2014**.
+This project was created as a course assignment for **Mobile Programming (Mobiiliohjelmointi) 2024**.
 
 **Scope**: Single-player app designed for use in Finland. All data stored locally (no cloud sync). Course information quality depends on Disc Golf Metrix API completeness.
 

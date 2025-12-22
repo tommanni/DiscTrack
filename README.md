@@ -2,6 +2,36 @@
 
 A disc golf tracking application for Android, created as a course project for Mobile Programming (Mobiiliohjelmointi) 2024. Track your rounds, find courses in Finland, and analyze your performance statistics.
 
+## Screenshots
+
+<table align="center">
+  <tr>
+    <td><img src="images/home_screen.png" width="200"/></td>
+    <td><img src="images/round_setup.png" width="200"/></td>
+    <td><img src="images/round_tracking.png" width="200"/></td>
+    <td><img src="images/round_results.png" width="200"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Home Screen</b></td>
+    <td align="center"><b>Round Setup</b></td>
+    <td align="center"><b>Round Tracking</b></td>
+    <td align="center"><b>Round Results</b></td>
+  </tr>
+</table>
+
+<table align="center">
+  <tr>
+    <td><img src="images/map_view.png" width="200"/></td>
+    <td><img src="images/map_view_cluster.png" width="200"/></td>
+    <td><img src="images/statistics.png" width="200"/></td>
+  </tr>
+  <tr>
+    <td align="center"><b>Map View</b></td>
+    <td align="center"><b>Map with Clustering</b></td>
+    <td align="center"><b>Statistics & Analytics</b></td>
+  </tr>
+</table>
+
 ## Features
 
 ### Round Tracking
